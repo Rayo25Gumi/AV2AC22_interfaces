@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Comparación de formatos de audio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Formatos de audio HTML5</h1>
+
+<div class="audios">
+  <div>
+    <span>MP3 128 kbps:</span>
+    <audio controls id="audio1" src="audio/audio_mp3_128.mp3"></audio>
+  </div>
+  <div>
+    <span>MP3 320 kbps:</span>
+    <audio controls id="audio2" src="audio/audio_mp3_320.mp3"></audio>
+  </div>
+  <div>
+    <span>WAV:</span>
+    <audio controls id="audio3" src="audio/audio.wav"></audio>
+  </div>
+  <div>
+    <span>OGG:</span>
+    <audio controls id="audio4" src="audio/audio.ogg"></audio>
+  </div>
+  <div>
+    <span>AAC (M4A):</span>
+    <audio controls id="audio5" src="audio/audio.m4a"></audio>
+  </div>
+  <div>
+    <span>FLAC:</span>
+    <audio controls id="audio6" src="audio/audio.flac"></audio>
+  </div>
+</div>
+
+<button onclick="playAll()">Reproducir todos</button>
+<button onclick="pauseAll()">Pausar todos</button>
+<table>
+  <tr>
+    <th>Formato</th>
+    <th>Calidad</th>
+    <th>Tamaño</th>
+    <th>Uso recomendado</th>
+  </tr>
+  <tr>
+    <td>MP3 128 kbps</td>
+    <td>Media</td>
+    <td>Pequeño</td>
+    <td>Streaming, web</td>
+  </tr>
+  <tr>
+    <td>MP3 320 kbps</td>
+    <td>Alta</td>
+    <td>Medio</td>
+    <td>Música con buena calidad</td>
+  </tr>
+  <tr>
+    <td>WAV</td>
+    <td>Muy alta</td>
+    <td>Muy grande</td>
+    <td>Edición de audio</td>
+  </tr>
+  <tr>
+    <td>OGG</td>
+    <td>Alta</td>
+    <td>Medio</td>
+    <td>Web libre de patentes</td>
+  </tr>
+  <tr>
+    <td>AAC</td>
+    <td>Alta</td>
+    <td>Pequeño</td>
+    <td>Móviles</td>
+  </tr>
+  <tr>
+    <td>FLAC</td>
+    <td>Sin pérdida</td>
+    <td>Grande</td>
+    <td>Audio profesional</td>
+  </tr>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
